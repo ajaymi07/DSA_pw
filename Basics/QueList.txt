@@ -1,0 +1,5 @@
+print hello world.
+Print Your Name, Age, and City
+Take Two Numbers and Print Their Sum,sub,devide,multiply
+print data type
+C++ Program – Size of Different Data Types Using sizeof()
